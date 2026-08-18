@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " 0#",
+    "  &",
+    "  &"
+  ],
+  "key": {
+    "#": {
+      "item": "mccource:pink_garnet"
+    },
+    "&": {
+      "item": "minecraft:iron_ingot"
+    },
+    "0": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "mccource:metal_detector"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mccource:block/sound_block"
+    }
+  }
+}

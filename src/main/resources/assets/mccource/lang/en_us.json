@@ -7,6 +7,15 @@
   "itemgroup.pink_garnet_group": "Pink Garnet",
   "block.mccource.deepslate_pink_garnet_ore": "Deepslate Pink Garnet Ore",
   "block.mccource.nether_pink_garnet_ore": "Nether Pink Garnet Ore",
-  "block.mccource.end_stone_pink_garnet_ore": "End Stone Pink Garnet Ore"
+  "block.mccource.end_stone_pink_garnet_ore": "End Stone Pink Garnet Ore",
+  "item.mccource.metaldetector.no_valuables": "No valuables in that block ):",
+  "item.mccource.metal_detector": "Metal Detector",
+  "block.mccource.sound_block": "Sound Block",
+  "item.mccource.cauliflower": "Cauliflower",
+  "item.mccource.peat_brick": "Peat Bricks",
+  "item.mccource.metal_detector.tooltip.!shift": "Press §cshift§r for more details!",
+  "item.mccource.metal_detector.tooltip.shift": "Right ckick a block to see if there are any valuables!!",
+  "block.mccource.soundblock.tooltip": "Stand, Click, or Sneak click = sound O=",
+  "item.mccource.banana": "Banana"
 
 }

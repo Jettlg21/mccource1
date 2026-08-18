@@ -7,6 +7,7 @@ import net.minecraft.util.Identifier;
 import net.ty.mccource.block.ModBlocks;
 import net.ty.mccource.item.ModItemClass;
 import net.ty.mccource.item.ModItemGroup;
+import net.ty.mccource.util.ModRegistries;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -23,6 +24,7 @@ public class MCCourceMod implements ModInitializer {
 		ModItemGroup.registerItemGroups();
 		ModItemClass.registerModItem();
 		ModBlocks.registerModBlocks();
+		ModRegistries.registerModStuffs();
 	}
 
 	public static Identifier id(String path) {

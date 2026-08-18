@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mccource:pink_garnet_ore",
+    "mccource:deepslate_pink_garnet_ore",
+    "mccource:end_stone_pink_garnet_ore",
+    "mccource:nether_pink_garnet_ore",
+    "mccource:pink_garnet_block",
+    "mccource:raw_pink_garnet_block"
+  ]
+}

@@ -18,6 +18,10 @@ public class ModItemGroup {
                     .icon(() -> new ItemStack(ModItemClass.Pink_Garnet)).entries((displayContext, entries) -> {
                         entries.add(ModItemClass.Pink_Garnet);
                         entries.add(ModItemClass.RAW_PINK_GARNET);
+                        entries.add(ModItemClass.METAL_DETECTOR);
+                        entries.add(ModItemClass.CAULIFLOWER);
+                        entries.add(ModItemClass.PEAT_BRICK);
+                        entries.add(ModItemClass.BANANA);
 
                         entries.add(ModBlocks.PINK_GARNET_BLOCK);
                         entries.add(ModBlocks.RAW_PINK_GARNET_BLOCK);
@@ -25,6 +29,8 @@ public class ModItemGroup {
                         entries.add(ModBlocks.DEEPSLATE_PINK_GARNET_ORE);
                         entries.add(ModBlocks.NETHER_PINK_GARNET_ORE);
                         entries.add(ModBlocks.END_STONE_PINK_GARNET_ORE);
+                        entries.add(ModBlocks.SOUND_BLOCK);
+
 
                     }).build());
 
